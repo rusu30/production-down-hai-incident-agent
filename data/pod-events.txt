@@ -1,0 +1,9 @@
+NAMESPACE   LAST SEEN   TYPE      REASON             OBJECT              MESSAGE
+production  12m         Normal    Scheduled          pod/payments-api-7d9f8c6b5-x2k4p   Successfully assigned production/payments-api-7d9f8c6b5-x2k4p to node-3
+production  11m         Normal    Pulled             pod/payments-api-7d9f8c6b5-x2k4p   Container image "payments-api:1.42.0" already present on machine
+production  11m         Normal    Created            pod/payments-api-7d9f8c6b5-x2k4p   Created container payments-api
+production  11m         Normal    Started            pod/payments-api-7d9f8c6b5-x2k4p   Started container payments-api
+production  9m          Warning   OOMKilling         pod/payments-api-7d9f8c6b5-x2k4p   Memory cgroup out of memory: Killed process 1 (java) total-vm:2147483648kB, anon-rss:262144kB
+production  9m          Warning   BackOff            pod/payments-api-7d9f8c6b5-x2k4p   Back-off restarting failed container payments-api in pod payments-api-7d9f8c6b5-x2k4p
+production  4m          Warning   BackOff            pod/payments-api-7d9f8c6b5-x2k4p   Back-off restarting failed container payments-api in pod payments-api-7d9f8c6b5-x2k4p
+production  2m          Warning   CrashLoopBackOff   pod/payments-api-7d9f8c6b5-x2k4p   Pod is in CrashLoopBackOff: last termination reason OOMKilled, exit code 137, restart count 6, memory limit 256Mi
