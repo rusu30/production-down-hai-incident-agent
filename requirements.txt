@@ -1,0 +1,4 @@
+# Only needed for the optional real-model and tracing paths.
+# The default mock run uses the Python standard library only.
+sentry-sdk>=2.0
+openai>=1.0
